@@ -12,7 +12,6 @@ class son(Father,Mother):
 s1 = son()
 s1.show1()
 s1.show2()
-    
 
 
     
